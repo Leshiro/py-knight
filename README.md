@@ -53,7 +53,7 @@ Alternatively, you can run the game without a terminal by running `main.pyw` (on
 ## Contributions
 Contributions, reporting issues and feature requests are welcome. Feel free to submit an issue or open a pull request.
 
-## Possible improvements
+## Possible Improvements
 - Remove global state variables & switch to `State` class object
 - Split save/load functions to separate file
 - Piece points indicator
@@ -66,8 +66,3 @@ Contributions, reporting issues and feature requests are welcome. Feel free to s
 This project would not be possible without the following resources:
 - Lichess's open source piece images: https://github.com/lichess-org/lila/tree/master/public/piece
 - Pinetools's great SVG to PNG converter: https://pinetools.com/bulk-batch-svg-converter-viewer
-
-
-## Built With
-- Python: https://www.python.org/
-- Pygame-ce: https://github.com/pygame-community/pygame-ce
